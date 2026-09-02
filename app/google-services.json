@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "106714470312",
-    "project_id": "sajumanand",
-    "storage_bucket": "sajumanand.firebasestorage.app"
+    "project_number": "840014818216",
+    "project_id": "sajumanand-b9e16",
+    "storage_bucket": "sajumanand-b9e16.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:106714470312:android:c3a39b198edfb9fdc0ef9d",
+        "mobilesdk_app_id": "1:840014818216:android:82512bc198ec265f6ecb9d",
         "android_client_info": {
           "package_name": "kr.co.wizecom.sajuman"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyA2q0pAewVJr4iUNZRONUpkeACrA1Hiym4"
+          "current_key": "AIzaSyAVZ6-A2bW0xi53zrj0sqh3ZaiZgYlbhVw"
         }
       ],
       "services": {
